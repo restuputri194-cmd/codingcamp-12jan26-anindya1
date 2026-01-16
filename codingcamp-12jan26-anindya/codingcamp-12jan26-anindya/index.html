@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- NAVBAR -->
+  <nav class="flex justify-between items-center px-6 py-4 border-b">
+    <div class="flex items-center gap-2">
+      <div class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center font-bold">A</div>
+      <span class="font-semibold">My Website</span>
+    </div>
+
+    <ul class="flex gap-4 text-sm">
+      <li><a href="#home" class="hover:underline">Home</a></li>
+      <li><a href="#profile" class="hover:underline">Our Profile</a></li>
+      <li><a href="#portfolio" class="hover:underline">Portfolio</a></li>
+      <li><a href="#message" class="hover:underline">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="px-6 py-12">
+    <h1 class="text-2xl font-bold mb-2">Hi Anindya, Welcome To Website</h1>
+    <p class="text-gray-500">Ini adalah website latihan pertama</p>
+
+    <div class="mt-10 h-64 border flex items-center justify-center text-gray-400">
+      1366 x 578
+    </div>
+  </section>
+
+  <!-- OUR HEADQUARTER -->
+  <section id="profile" class="px-6 py-12 border-t">
+    <h2 class="text-xl font-bold mb-6">Our Headquarter</h2>
+
+    <div class="flex gap-12 flex-wrap">
+      <div class="text-center">
+        <div class="circle"></div>
+        <p>Jakarta</p>
+      </div>
+      <div class="text-center">
+        <div class="circle"></div>
+        <p>Bandung</p>
+      </div>
+      <div class="text-center">
+        <div class="circle"></div>
+        <p>Surabaya</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE US -->
+  <section id="message" class="px-6 py-12 border-t">
+  <h2 class="text-xl font-bold mb-6">Message Us</h2>
+
+  <!-- FORM -->
+  <form id="messageForm" class="space-y-4 max-w-xl">
+    <div>
+      <label>Nama</label>
+      <input type="text" id="name" class="input" placeholder="Nama">
+    </div>
+
+    <div>
+      <label>Tanggal Lahir</label>
+      <input type="date" id="birth" class="input">
+    </div>
+
+    <div>
+      <label>Jenis Kelamin</label><br>
+      <input type="radio" name="gender" value="Laki-Laki"> Laki-Laki
+      <input type="radio" name="gender" value="Perempuan" class="ml-4"> Perempuan
+    </div>
+
+    <div>
+      <label>Pesan</label>
+      <textarea id="messageText" class="input" placeholder="Pesan"></textarea>
+    </div>
+
+    <button class="px-4 py-2 border bg-gray-100 hover:bg-gray-200">
+      Submit
+    </button>
+  </form>
+
+  <!-- HASIL DI BAWAH -->
+  <div class="border p-4 text-sm mt-6 max-w-xl" id="result">
+    <p><strong>Current Time:</strong></p>
+    <p>—</p>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4 text-sm text-gray-500">
+    Created By RevoU
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
